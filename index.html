@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoes World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<style>
+    .encabezado {
+        text-align: center;
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: #070707;
+        margin: 35px 0 15px 0;
+        text-shadow: 0 0 8px rgba(255, 90, 95, 0.3);
+    }
+
+    .slider-frame {
+        width: 1180px;
+        height: auto;
+        margin: 50px auto;
+        overflow: hidden;
+        border-radius: 16px;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .slider-frame .slides {
+        display: flex;
+        width: 400%;
+        /* 4 imágenes */
+        animation: slide 18s infinite;
+    }
+
+    .slider-frame .slide {
+        width: 100%;
+    }
+
+    .slider-frame img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Animación suave */
+    @keyframes slide {
+        0% {
+            transform: translateX(0%);
+        }
+
+        25% {
+            transform: translateX(-25%);
+        }
+
+        50% {
+            transform: translateX(-50%);
+        }
+
+        75% {
+            transform: translateX(-75%);
+        }
+
+        100% {
+            transform: translateX(0%);
+        }
+    }
+</style>
+
+<body>
+
+    <header id="header" class="header">
+        <div class="header-container">
+            <!-- LOGO -->
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="login/logo.png" alt="Logo de la empresa" id="logo">
+                </a>
+            </div>
+
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Menú de navegación -->
+            <nav class="navct" id="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.php">Productos</a></li>
+                    <li><a href="SobreNosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="contactanos.php">Contacto</a></li>
+                    <li><a href="dashboard.php">Dashboard</a></li>
+                </ul>
+            </nav>
+
+            <!-- CARRITO -->
+            <div class="carrito-container">
+                <div class="submenu">
+                    <img src="css/img/cart.png" alt="" id="img-carrito">
+                    <div id="carrito">
+                        <table id="lista-carrito" class="u-full-width">
+                            <thead>
+                                <tr>
+                                    <th>Imagen</th>
+                                    <th>Nombre</th>
+                                    <th>Precio</th>
+                                    <th>Cantidad</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                        <a href="#" id="vaciar-carrito" class="button u-full-width">Vaciar Carrito</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="hero">
+        <div class="container">
+            <div class="row">
+                <div class="six columns">
+                    <div class="contenido-hero">
+                        <h2>Bienvenido a nuestra tienda de calzado online</h2>
+                        <span>Encuentra el par perfecto para ti</span>
+                        <a href="productos.php" class="button button-primary">Ver Productos</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="barra">
+        <div class="container">
+            <div class="row">
+                <div class="four columns icono icono1">
+                    <p>Envios Gratis<br>
+                        Explora nuestra coleccion
+                    </p>
+                </div>
+                <div class="four columns icono icono2">
+                    <p>Expertos en calzado<br>
+                        Calzado de calidad
+                    </p>
+                </div>
+                <div class="four columns icono icono3">
+                    <p>Diferentes marcas<br>
+                        Variedad de estilos
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <h1 id="encabezado" class="encabezado">Productos Top</h1>
+
+    <div class="slider-frame">
+        <div class="slides">
+            <div class="slide">
+                <img src="css/img/producto1.avif" alt="">
+            </div>
+            <div class="slide">
+                <img src="css/img/producto2.avif" alt="">
+            </div>
+            <div class="slide">
+                <img src="css/img/producto3.avif" alt="">
+            </div>
+            <div class="slide">
+                <img src="css/img/producto4.avif" alt="">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Shoes World — Todos los derechos reservados | <a href="contactanos.php">Contáctanos</a></p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,141 @@
+:root {
+    --blanco: #F0F7EE;
+    --rojo: #A52422;
+    --fuente: 'Quicksand', sans-serif;
+    --negro: #111111;
+}
+
+html {
+    box-sizing: border-box;
+    height: 100%;
+}
+
+*, *::after, *::before {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: var(--fuente);
+    background-color: var(--blanco);
+    margin: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+}
+
+.contenedor {
+    margin: 0;
+    max-width: 100%;
+    width: 100%;
+    box-shadow: none;
+    border-radius: 0;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.contenedor-formulario {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.imagen-formulario {
+    background-image: url('login2.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex: 0 0 calc(70%);
+    position: relative;
+    min-height: 300px; 
+}
+
+.logo-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-login img {
+    width: 250px; 
+    height: auto;
+   filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(93deg) brightness(103%) contrast(140%); 
+}
+
+@media (min-width: 768px) {
+    .imagen-formulario {
+        height: auto;
+        background-position: right;
+    }
+}
+
+@media (min-width: 1200px) {
+  .imagen-formulario{
+    background-position: center;
+
+  }
+}
+
+@media (min-width: 768px) {
+  .contenedor-formulario {
+    display: flex;
+   }
+}
+
+.formulario {
+    padding: 50px 30px;
+    background-color: var(--rojo);
+    flex: 1 1 calc(30%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.texto-formulario, h2, .input label, .password-olvidada a {
+    color: var(--blanco);
+}
+
+.texto-formulario h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.texto-formulario p {
+    font-size: 22px;
+    text-align: center;
+}
+
+.input label {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.password-olvidada {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.input input {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 5px;
+    outline: none;
+}
+
+.input input[type="submit"] {
+    background-color: var(--blanco);
+    font-size: 22px;
+    font-weight: bold;
+    border: none;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.input input[type="submit"]:hover {
+    background-color: #e0e7e4;
+    cursor: pointer;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Shoes World | Sobre Nosotros </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/skeleton/2.0.4/skeleton.min.css">
+  <link rel="stylesheet" href="css/estilo.css">
+
+  <style>
+    .sobre-nosotros {
+      max-width: 1100px;
+      margin: 60px auto;
+      text-align: center;
+      color: #111;
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+
+    .sobre-nosotros h1 {
+      font-size: 2.5rem;
+      color: #A52422;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+
+    .sobre-nosotros p {
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    .equipo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 50px;
+    }
+
+    .miembro {
+      width: 250px;
+      text-align: center;
+    }
+
+    .miembro img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #A52422;
+    }
+
+    .miembro h3 {
+      margin: 10px 0 5px;
+      color: #A52422;
+    }
+
+    .miembro p {
+      font-size: 1.5rem;
+      color: #555;
+    }
+
+    .mision {
+      padding: 40px 20px;
+      margin-top: 60px;
+      border-radius: 12px;
+    }
+
+    .mision h2 {
+      color: #A52422;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="header" class="header">
+    <div class="header-container">
+      <!-- LOGO -->
+      <div class="logo-container">
+        <a href="index.html">
+          <img src="login/logo.png" alt="Logo de la empresa" id="logo">
+        </a>
+      </div>
+
+      <!-- MENÚ -->
+      <nav class="navct">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.php">Productos</a></li>
+          <li><a href="SobreNosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contactanos.php">Contacto</a></li>
+          <li><a href="dashboard.php">Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <!-- CARRITO -->
+      <div class="carrito-container">
+        <div class="submenu">
+          <img src="css/img/cart.png" alt="" id="img-carrito">
+          <div id="carrito">
+            <table id="lista-carrito" class="u-full-width">
+              <thead>
+                <tr>
+                  <th>Imagen</th>
+                  <th>Nombre</th>
+                  <th>Precio</th>
+                  <th>Cantidad</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+            <a href="#" id="vaciar-carrito" class="button u-full-width">Vaciar Carrito</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sobre-nosotros">
+    <h1>Sobre Nosotros</h1>
+    <p>En <strong>Shoes World</strong> creemos que cada paso cuenta. Nacimos con la visión de ofrecer calzado
+      moderno, cómodo y duradero para todas las personas que buscan estilo sin perder calidad.</p>
+    <p>Somos un equipo apasionado por la moda y la innovación, comprometido en brindarte una experiencia de compra
+      online rápida, segura y confiable.</p>
+
+    <div class="mision">
+      <h2>Nuestra Misión</h2>
+      <p>Proporcionar calzado que inspire confianza y comodidad, conectando el diseño moderno con materiales de la
+        más alta calidad.</p>
+    </div>
+
+    <div class="equipo">
+      <div class="miembro">
+        <img src="css/img/maria.png" alt="Miembro del equipo">
+        <h3>María López</h3>
+        <p>Diseñadora de Producto</p>
+      </div>
+      <div class="miembro">
+        <img src="css/img/fotoCurriculum.png" alt="Miembro del equipo">
+        <h3>Daniel Cuello</h3>
+        <p>Fundador & CEO</p>
+      </div>
+      <div class="miembro">
+        <img src="css/img/jose.png" alt="Miembro del equipo">
+        <h3>José Pérez</h3>
+        <p>Gerente de Ventas</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Shoes World — Todos los derechos reservados | <a href="contactanos.php">Contáctanos</a></p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
